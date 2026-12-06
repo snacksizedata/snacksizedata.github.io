@@ -1,0 +1,22 @@
+# Cortex Agent Evaluation Configuration — Variant Advanced
+# Updated: 2026-12-06
+#
+# This config is uploaded to a Snowflake stage and referenced
+# when running evaluations via SQL or Snowsight.
+evaluation:
+  agent_params:
+    agent_name: "DEV_DATA.AGENTS.VARIANT_AGENT"
+    agent_type: "CORTEX AGENT"
+    agent_version: "LIVE"
+  run_params:
+    label: "Advanced Variant Evaluation"
+    description: "Advanced evaluation using 25 questions from EVAL_VARIANT_AGENT_ADVANCED"
+  source_metadata:
+    type: "dataset"
+    dataset_name: "DEV_DATA.EVALUATIONS.DATASET_EVAL_VARIANT_AGENT_ADVANCED"
+
+metrics:
+  - name: "answer_correctness"
+    version: "auto"
+  - name: "logical_consistency"
+    version: "auto"

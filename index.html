@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SNACK SIZE DATA | Better Data &gt; Smarter AI &gt; Small Bites</title>
-  <meta name="description" content="Fractional CDO and governed AI services for $5M–$50M SMBs. Fixed-scope data and AI sprints without the $250K full-time hire." />
-  
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <meta name="description"
+    content="Rightsized data and AI playbooks, agent skills, evaluation configs, and reference guides from Snack Size Data. Better data, smarter AI, small bites." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -20,6 +24,7 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
             display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
           },
           colors: {
             slatebrand: {
@@ -38,453 +43,973 @@
       }
     }
   </script>
+
   <style>
     /* Subtle isometric grid background pattern */
     .bg-iso-grid {
-      background-image: 
+      background-image:
         linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
       background-size: 48px 48px;
     }
   </style>
 </head>
-<body class="bg-white text-slate-800 antialiased selection:bg-coral-500 selection:text-white">
+
+<body
+  class="bg-slate-50 text-slate-800 antialiased selection:bg-coral-500 selection:text-white overflow-x-hidden min-h-screen flex flex-col">
 
   <!-- NAVIGATION BAR -->
   <header class="sticky top-0 z-50 bg-slatebrand-900/95 backdrop-blur border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-3">
       <!-- Brand Lockup -->
-      <a href="#" class="flex items-center gap-3 group">
+      <a href="https://www.snacksizedata.com" target="_blank" rel="noopener noreferrer"
+        class="flex items-center gap-2 sm:gap-3.5 group shrink-0">
         <!-- Inline SVG: 3-Cube Cocktail Skewer -->
-        <svg class="w-10 h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Snack Size Data Logo">
-          <!-- Skewer Needle -->
-          <line x1="20" y1="80" x2="76" y2="24" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
-          <!-- Ring Handle -->
-          <circle cx="81" cy="19" r="6" stroke="#FFFFFF" stroke-width="3.5"/>
-          <!-- Bottom White Cube -->
-          <g transform="translate(29, 71)">
-            <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FFFFFF"/>
-            <polygon points="-12,-6 0,1 0,14 -12,7" fill="#E2E8F0"/>
-            <polygon points="0,1 12,-6 12,7 0,14" fill="#CBD5E1"/>
-          </g>
-          <!-- Middle Coral Cube -->
-          <g transform="translate(48, 52)">
-            <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FF7849"/>
-            <polygon points="-12,-6 0,1 0,14 -12,7" fill="#F05A28"/>
-            <polygon points="0,1 12,-6 12,7 0,14" fill="#C2410C"/>
-          </g>
-          <!-- Top White Cube -->
-          <g transform="translate(67, 33)">
-            <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FFFFFF"/>
-            <polygon points="-12,-6 0,1 0,14 -12,7" fill="#E2E8F0"/>
-            <polygon points="0,1 12,-6 12,7 0,14" fill="#CBD5E1"/>
-          </g>
-        </svg>
+        <div
+          class="p-1 rounded-xl bg-slatebrand-800/90 border border-slate-700/80 shadow-md group-hover:border-coral-500/50 transition-colors shrink-0">
+          <svg class="w-8 h-8 sm:w-10 sm:h-10 shrink-0 transition-transform duration-300 group-hover:scale-105"
+            viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Snack Size Data Cocktail Skewer Logo">
+            <line x1="20" y1="80" x2="76" y2="24" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+            <circle cx="81" cy="19" r="6" stroke="#FFFFFF" stroke-width="3.5" />
+            <g transform="translate(29, 71)">
+              <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FFFFFF" />
+              <polygon points="-12,-6 0,1 0,14 -12,7" fill="#E2E8F0" />
+              <polygon points="0,1 12,-6 12,7 0,14" fill="#CBD5E1" />
+            </g>
+            <g transform="translate(48, 52)">
+              <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FF7849" />
+              <polygon points="-12,-6 0,1 0,14 -12,7" fill="#F05A28" />
+              <polygon points="0,1 12,-6 12,7 0,14" fill="#C2410C" />
+            </g>
+            <g transform="translate(67, 33)">
+              <polygon points="0,-13 12,-6 0,1 -12,-6" fill="#FFFFFF" />
+              <polygon points="-12,-6 0,1 0,14 -12,7" fill="#E2E8F0" />
+              <polygon points="0,1 12,-6 12,7 0,14" fill="#CBD5E1" />
+            </g>
+          </svg>
+        </div>
 
         <div class="flex flex-col">
-          <div class="font-display font-extrabold text-xl tracking-tight leading-none">
+          <div class="font-display font-extrabold text-sm sm:text-xl tracking-tight leading-none whitespace-nowrap">
             <span class="text-white">SNACK</span>
             <span class="text-coral-500">SIZE</span>
             <span class="text-white">DATA</span>
           </div>
-          <span class="text-[11px] font-medium text-slate-300 tracking-wide mt-1">
-            Better Data <span class="text-coral-400">&gt;</span> Smarter AI <span class="text-coral-400">&gt;</span> Small Bites
+          <span class="hidden sm:block text-[11px] font-medium text-slate-300 tracking-wide mt-1">
+            Better Data <span class="text-coral-400">&gt;</span> Smarter AI <span class="text-coral-400">&gt;</span>
+            Small Bites
           </span>
         </div>
       </a>
 
       <!-- Desktop Nav Links -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-        <a href="#problem" class="hover:text-white transition-colors">The Problem</a>
-        <a href="#menu" class="hover:text-white transition-colors">Services &amp; Pricing</a>
-        <a href="#how-we-work" class="hover:text-white transition-colors">How We Work</a>
-        <a href="#about" class="hover:text-white transition-colors">About</a>
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
+        <a href="#folders" class="hover:text-white transition-colors">Repository Menu</a>
+        <a href="https://github.com/snacksizedata/snacksizedata.github.io" target="_blank" rel="noopener noreferrer"
+          class="hover:text-white transition-colors inline-flex items-center gap-1.5">
+          <span>GitHub Repo</span>
+          <svg class="w-3.5 h-3.5 opacity-75" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
       </nav>
 
-      <!-- Header CTA -->
-      <div class="flex items-center gap-3">
-        <a href="#book" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-sm transition-colors shadow-sm">
-          Book a 20-Min Call
+      <!-- Header Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <button id="btn-refresh-tree" type="button" title="Refresh folder list from GitHub"
+          class="hidden lg:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebrand-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-display font-semibold text-xs transition-colors">
+          <svg id="refresh-icon" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Sync</span>
+        </button>
+        <a href="https://www.snacksizedata.com" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center justify-center px-3.5 py-2 sm:py-2.5 rounded-lg bg-slatebrand-800 hover:bg-slate-700 border border-slate-700 text-white font-display font-semibold text-xs sm:text-sm transition-colors whitespace-nowrap">
+          Explore Full Services &rarr;
         </a>
+        <a href="https://calendar.proton.me/u/3/bookings#fEKfkzCD9PADO4DeawrhUJyiIUcLw2vNGWkW3rH8fKA=" target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-2.5 py-1.5 sm:px-4 sm:py-2.5 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-xs sm:text-sm transition-colors shadow-sm whitespace-nowrap">
+          Book a 30 Minute Call
+        </a>
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-expanded="false"
+          aria-controls="mobile-menu" aria-label="Toggle navigation menu"
+          class="md:hidden inline-flex items-center justify-center p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slatebrand-800 transition-colors">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </div>
+    </div>
+
+    <!-- Mobile / Tablet Collapsible Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slatebrand-900">
+      <nav class="px-4 py-4 space-y-2 text-sm font-medium text-slate-300">
+        <a href="#folders" onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg hover:bg-slatebrand-800 hover:text-white transition-colors">Repository
+          Menu</a>
+        <a href="https://github.com/snacksizedata/snacksizedata.github.io" target="_blank" rel="noopener noreferrer"
+          onclick="closeMobileMenu()"
+          class="block px-3 py-2.5 rounded-lg hover:bg-slatebrand-800 hover:text-white transition-colors">GitHub
+          Repo</a>
+        <a href="https://www.snacksizedata.com" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()"
+          class="mt-2 inline-flex w-full items-center justify-center px-4 py-2.5 rounded-lg bg-slatebrand-800 hover:bg-slate-700 border border-slate-700 text-white font-display font-semibold text-sm transition-colors">
+          Explore Full Services &rarr;
+        </a>
+      </nav>
     </div>
   </header>
 
   <!-- HERO SECTION -->
-  <section class="bg-slatebrand-900 bg-iso-grid text-white py-20 lg:py-28 border-b border-slate-800">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slatebrand-800 border border-slate-700 text-coral-400 text-xs font-display font-bold uppercase tracking-wider mb-6">
-        Fractional CDO &amp; Governed AI for Growing SMBs ($5M–$50M)
-      </div>
+  <section class="bg-slatebrand-900 bg-iso-grid text-white py-14 sm:py-20 lg:py-24 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div
+          class="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-slatebrand-800 border border-slate-700 text-coral-400 text-[11px] sm:text-xs font-display font-bold uppercase tracking-wider mb-5 sm:mb-6">
+          Rightsized Data &amp; AI Solutions for Growing SMBs
+        </div>
 
-      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.1] mb-6">
-        Smart data, <span class="text-coral-500">small bites.</span>
-      </h1>
+        <h1
+          class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.1] mb-5 sm:mb-6">
+          Smart data, <span class="text-coral-500">small bites.</span>
+        </h1>
 
-      <p class="font-display font-semibold text-xl sm:text-2xl text-slate-200 max-w-3xl mx-auto mb-6">
-        Enterprise-grade data strategy and hallucination-tested AI—packaged into fixed-scope sprints without the $250K full-time hire.
-      </p>
+        <p class="font-display font-semibold text-lg sm:text-2xl text-slate-200 max-w-2xl mb-5">
+          Skills and templates supporting <em class="text-coral-400 font-medium not-italic">governed data &amp;
+            AI</em>.
+        </p>
 
-      <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
-        Most growing companies don’t have an AI problem—they have a <em class="text-white font-medium not-italic">data context</em> problem. We untangle your disconnected spreadsheets, align your core business metrics, and deploy governed AI agents your leadership team can actually trust.
-      </p>
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
+          Driving value from AI requires clean, consistent data, clear definitions, and repeatable workflows your team
+          can actually trust.
+        </p>
 
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#book" class="w-full sm:w-auto px-7 py-4 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-base transition-all shadow-lg shadow-coral-500/20">
-          Start With a 1-Week Checkup ($2,500)
-        </a>
-        <a href="#menu" class="w-full sm:w-auto px-7 py-4 rounded-lg bg-slatebrand-800 hover:bg-slate-700 text-white border border-slate-700 font-display font-semibold text-base transition-colors">
-          Explore the 5-SKU Menu &darr;
-        </a>
+        <!-- Search + Live Stats Bar -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div class="relative flex-1 max-w-md">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input id="global-search" type="search" placeholder="Filter folders by name, purpose, or file…"
+              class="w-full pl-10 pr-4 py-3 rounded-lg bg-slatebrand-950/80 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-coral-500 focus:ring-1 focus:ring-coral-500 transition-colors" />
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 text-xs font-medium">
+            <span id="stat-folders"
+              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebrand-800/90 border border-slate-700 text-slate-200 font-display font-bold">
+              -- Folders
+            </span>
+            <span id="stat-files"
+              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebrand-800/90 border border-slate-700 text-slate-200 font-display font-bold">
+              -- Files
+            </span>
+            <span id="data-source-pill"
+              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebrand-800/60 border border-slate-700/80 text-slate-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+              <span>Loading index…</span>
+            </span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- THE PROBLEM SECTION -->
-  <section id="problem" class="py-20 lg:py-24 bg-slate-50 border-b border-slate-200">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mb-12">
-        <p class="text-coral-600 font-display font-bold text-sm uppercase tracking-wider mb-2">The Bottleneck</p>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slatebrand-900 tracking-tight mb-4">
-          You can’t put AI on top of broken definitions.
-        </h2>
-        <p class="text-lg text-slate-600 leading-relaxed">
-          Right now, leadership teams everywhere are pasting messy CSV exports into ChatGPT or Copilot—and getting confident-sounding hallucinations in return.
+  <!-- FOLDERS DIRECTORY -->
+  <main id="folders" class="flex-1 py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-coral-600 font-display font-bold text-sm uppercase tracking-wider mb-2">Repository Menu</p>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slatebrand-900 tracking-tight mb-2">
+            Browse Our Folders
+          </h2>
+          <p class="text-base text-slate-600">
+            Modular, bite-sized data and AI resources—each packaged in its own folder with clear documentation and
+            ready-to-use configs.
+          </p>
+        </div>
+        <p id="folder-filter-note" class="text-sm text-slate-500 shrink-0">
+          Auto-indexed from the repository root.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6 mb-10">
-        <!-- Card 1 -->
-        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-coral-500/10 text-coral-600 flex items-center justify-center font-display font-extrabold text-lg mb-4">01</div>
-          <h3 class="font-display font-bold text-lg text-slatebrand-900 mb-2">Conflicting Numbers</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Sales, Finance, and Ops don’t agree on the numbers. If three departments have three different formulas for <strong>Gross Margin</strong>, <strong>Active Customer</strong>, or <strong>Churn</strong>, AI just multiplies the confusion.
-          </p>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-coral-500/10 text-coral-600 flex items-center justify-center font-display font-extrabold text-lg mb-4">02</div>
-          <h3 class="font-display font-bold text-lg text-slatebrand-900 mb-2">Bloated Agencies</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Enterprise agencies move too slow and cost too much. You don’t need a six-figure consulting firm or an open-ended two-year data warehouse rebuild.
-          </p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-coral-500/10 text-coral-600 flex items-center justify-center font-display font-extrabold text-lg mb-4">03</div>
-          <h3 class="font-display font-bold text-lg text-slatebrand-900 mb-2">Premature C-Suite Hire</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            You’re not ready for a $250K+ full-time Chief Data Officer. You need senior architectural direction and hands-on execution—right-sized for your stage of growth.
-          </p>
-        </div>
-      </div>
-
-      <!-- The Fix Callout -->
-      <div class="bg-slatebrand-900 text-white p-6 sm:p-8 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-        <div>
-          <span class="text-coral-400 font-display font-bold uppercase text-xs tracking-wider">The Fix</span>
-          <p class="font-display font-bold text-lg sm:text-xl mt-1">
-            Modular, bite-sized data and AI deliverables with fixed prices, clear timelines, and zero scope creep.
-          </p>
-        </div>
-        <a href="#menu" class="shrink-0 px-5 py-2.5 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-sm transition-colors">
-          See Pricing &rarr;
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- THE MENU (5-SKU SERVICES & PRICING) -->
-  <section id="menu" class="py-20 lg:py-24 bg-white border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
-        <div class="max-w-2xl">
-          <p class="text-coral-600 font-display font-bold text-sm uppercase tracking-wider mb-2">Productized Menu</p>
-          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slatebrand-900 tracking-tight mb-3">
-            Pick the exact bite you need.
-          </h2>
-          <p class="text-lg text-slate-600">
-            Every engagement has a fixed price, a tangible deliverable, and a hard stop. Start small with a 5-day diagnostic or snap modules together as you scale.
-          </p>
-        </div>
-
-        <!-- Currency Switcher -->
-        <div class="inline-flex items-center bg-slate-100 p-1 rounded-lg border border-slate-200 self-start">
-          <button id="btn-cad" onclick="setCurrency('CAD')" class="px-3.5 py-1.5 rounded-md text-xs font-display font-bold bg-slatebrand-900 text-white transition-colors">
-            CAD ($)
-          </button>
-          <button id="btn-usd" onclick="setCurrency('USD')" class="px-3.5 py-1.5 rounded-md text-xs font-display font-bold text-slate-600 hover:text-slatebrand-900 transition-colors">
-            USD ($)
-          </button>
-        </div>
-      </div>
-
-      <!-- Top Row: 3 Fixed-Scope Sprints -->
-      <div class="grid lg:grid-cols-3 gap-8 mb-8">
-        <!-- SKU 1 -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-7 flex flex-col justify-between shadow-sm hover:border-slate-300 transition-all">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded bg-slate-100 text-slatebrand-900 font-display font-bold text-xs">1 Week Fixed</span>
-              <span class="text-xs font-medium text-slate-500">Diagnostic</span>
-            </div>
-            <h3 class="font-display font-extrabold text-xl text-slatebrand-900 mb-1">1. Data &amp; AI Readiness Checkup</h3>
-            <p class="text-sm text-coral-600 font-medium mb-4">A 5-day sanity check before you spend big.</p>
-            <div class="mb-6 pb-6 border-b border-slate-100">
-              <span class="price-tag font-display font-extrabold text-3xl text-slatebrand-900" data-cad="$2,500" data-usd="$1,900">$2,500</span>
-              <span class="currency-label text-xs font-semibold text-slate-500 ml-1">CAD</span>
-            </div>
-            <p class="text-xs text-slate-500 mb-4"><strong class="text-slate-700">Best for:</strong> Founders and COOs who want a fast, low-risk audit of where bad data is costing them money.</p>
-            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Read-only schema &amp; hygiene audit of up to 3 core systems (CRM, accounting, ops)</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Scored <strong>DELTATAT Maturity Matrix</strong> across 7 readiness dimensions</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> <strong>"Top 3 Data Fires" Action Brief</strong> ranked by ROI vs. effort</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Monday Kickoff &rarr; Friday Live Executive Readout</li>
-            </ul>
-          </div>
-          <a href="#book" class="w-full py-3 px-4 rounded-lg border border-slatebrand-900 text-slatebrand-900 hover:bg-slatebrand-900 hover:text-white font-display font-bold text-sm text-center transition-colors">
-            Book Checkup
-          </a>
-        </div>
-
-        <!-- SKU 2 -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-7 flex flex-col justify-between shadow-sm hover:border-slate-300 transition-all">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded bg-slate-100 text-slatebrand-900 font-display font-bold text-xs">2 Weeks Fixed</span>
-              <span class="text-xs font-medium text-slate-500">Alignment</span>
-            </div>
-            <h3 class="font-display font-extrabold text-xl text-slatebrand-900 mb-1">2. KPI &amp; Semantic Blueprint</h3>
-            <p class="text-sm text-coral-600 font-medium mb-4">One definition for every number.</p>
-            <div class="mb-6 pb-6 border-b border-slate-100">
-              <span class="price-tag font-display font-extrabold text-3xl text-slatebrand-900" data-cad="$6,500" data-usd="$5,000">$6,500</span>
-              <span class="currency-label text-xs font-semibold text-slate-500 ml-1">CAD</span>
-            </div>
-            <p class="text-xs text-slate-500 mb-4"><strong class="text-slate-700">Best for:</strong> Leadership teams tired of arguing over whose spreadsheet is right.</p>
-            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Cross-functional alignment on up to <strong>15 core business metrics</strong> (Margin, Churn, LTV)</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Production-ready <strong>Business Glossary &amp; Metric Spec</strong> (codified in dbt / Snowflake YAML)</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Lightweight Data Architecture Map so humans and AI speak the same language</li>
-            </ul>
-          </div>
-          <a href="#book" class="w-full py-3 px-4 rounded-lg border border-slatebrand-900 text-slatebrand-900 hover:bg-slatebrand-900 hover:text-white font-display font-bold text-sm text-center transition-colors">
-            Scope Blueprint
-          </a>
-        </div>
-
-        <!-- SKU 3 (Signature Sprint - Highlighted) -->
-        <div class="rounded-2xl border-2 border-coral-500 bg-slatebrand-900 text-white p-7 flex flex-col justify-between shadow-xl relative">
-          <div class="absolute -top-3.5 right-6 px-3 py-0.5 rounded-full bg-coral-500 text-white font-display font-bold text-xs uppercase tracking-wider">
-            Signature Sprint
-          </div>
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded bg-slatebrand-800 text-coral-400 font-display font-bold text-xs">4 Weeks Fixed</span>
-              <span class="text-xs font-medium text-slate-400">Build &amp; Launch</span>
-            </div>
-            <h3 class="font-display font-extrabold text-xl text-white mb-1">3. Governed AI Agent Launchpad</h3>
-            <p class="text-sm text-coral-400 font-medium mb-4">Plain-English AI that never guesses.</p>
-            <div class="mb-6 pb-6 border-b border-slate-800">
-              <span class="price-tag font-display font-extrabold text-3xl text-white" data-cad="$18,000" data-usd="$14,000">$18,000</span>
-              <span class="currency-label text-xs font-semibold text-slate-400 ml-1">CAD</span>
-            </div>
-            <p class="text-xs text-slate-300 mb-4"><strong class="text-white">Best for:</strong> Ops-heavy SMBs ready to automate reporting and query data in plain English.</p>
-            <ul class="space-y-2.5 text-sm text-slate-200 mb-8">
-              <li class="flex items-start gap-2"><span class="text-coral-400 font-bold">&check;</span> Lightweight cloud warehouse setup (Fivetran + Snowflake + dbt) for SMB budgets</li>
-              <li class="flex items-start gap-2"><span class="text-coral-400 font-bold">&check;</span> Core customer &amp; revenue deduplication across disconnected systems</li>
-              <li class="flex items-start gap-2"><span class="text-coral-400 font-bold">&check;</span> <strong>1 Hallucination-Tested AI Data Agent</strong> (verified on a 10-question accuracy benchmark) + <strong>1 Core Executive Dashboard</strong></li>
-            </ul>
-          </div>
-          <a href="#book" class="w-full py-3 px-4 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-sm text-center transition-colors">
-            Launch AI Agent
-          </a>
-        </div>
-      </div>
-
-      <!-- Bottom Row: 2 Ongoing Subscriptions / Retainers -->
-      <div class="grid md:grid-cols-2 gap-8">
-        <!-- SKU 4 -->
-        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-slatebrand-900 font-display font-bold text-xs">Monthly Subscription</span>
-              <span class="text-xs font-medium text-slate-500">Technical Care</span>
-            </div>
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-3">
-              <h3 class="font-display font-extrabold text-xl text-slatebrand-900">4. Semantic &amp; Agent Care Plan</h3>
-              <div>
-                <span class="price-tag font-display font-extrabold text-2xl text-slatebrand-900" data-cad="$2,500" data-usd="$2,000">$2,500</span>
-                <span class="currency-label text-xs font-semibold text-slate-500">CAD/mo</span>
-              </div>
-            </div>
-            <p class="text-sm text-coral-600 font-medium mb-4">Keep your data sharp and your cloud bill lean.</p>
-            <ul class="space-y-2 text-sm text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Monthly <strong>AI Hallucination &amp; Query Log Audit</strong> to eliminate drift</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Pipeline &amp; schema break-fix monitoring (Fivetran / dbt / Snowflake)</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Snowflake FinOps cost tuning + up to 2 metric updates per month</li>
-            </ul>
-          </div>
-          <a href="#book" class="inline-flex items-center text-sm font-display font-bold text-slatebrand-900 hover:text-coral-600 transition-colors">
-            Inquire About Care Plan &rarr;
-          </a>
-        </div>
-
-        <!-- SKU 5 -->
-        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-slatebrand-900 font-display font-bold text-xs">Quarterly Retainer</span>
-              <span class="text-xs font-medium text-slate-500">Executive Leadership</span>
-            </div>
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-3">
-              <h3 class="font-display font-extrabold text-xl text-slatebrand-900">5. Fractional Chief Data Officer</h3>
-              <div>
-                <span class="price-tag font-display font-extrabold text-2xl text-slatebrand-900" data-cad="$5,500" data-usd="$4,200">$5,500</span>
-                <span class="currency-label text-xs font-semibold text-slate-500">CAD/mo</span>
-              </div>
-            </div>
-            <p class="text-sm text-coral-600 font-medium mb-4">C-suite data leadership, scaled to fit.</p>
-            <ul class="space-y-2 text-sm text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Weekly 45-minute executive sync + Agile analytics backlog prioritization</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Data Governance Council leadership and software vendor evaluation</li>
-              <li class="flex items-start gap-2"><span class="text-coral-500 font-bold">&check;</span> Hiring support and hands-on mentorship for junior analysts</li>
-            </ul>
-          </div>
-          <a href="#book" class="inline-flex items-center text-sm font-display font-bold text-slatebrand-900 hover:text-coral-600 transition-colors">
-            Discuss Fractional CDO &rarr;
-          </a>
+      <!-- Folder Cards Container -->
+      <div id="folder-grid" class="grid gap-8">
+        <!-- Skeleton Loader -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-8 animate-pulse">
+          <div class="h-5 w-28 bg-slate-200 rounded mb-4"></div>
+          <div class="h-7 w-1/2 bg-slate-200 rounded mb-3"></div>
+          <div class="h-4 w-full bg-slate-100 rounded mb-2"></div>
+          <div class="h-4 w-4/5 bg-slate-100 rounded mb-6"></div>
+          <div class="h-24 w-full bg-slate-100 rounded-xl"></div>
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- HOW WE WORK (GUARDRAILS) -->
-  <section id="how-we-work" class="py-20 bg-slatebrand-900 text-white border-b border-slate-800">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <p class="text-coral-400 font-display font-bold text-sm uppercase tracking-wider mb-2">Operating Principles</p>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
-          Built for busy operators—not endless billing.
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-slatebrand-800/70 border border-slate-700/80 p-7 rounded-xl">
-          <h3 class="font-display font-bold text-lg text-coral-400 mb-2">Paid Diagnostics Over Free Pitching</h3>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            No drawn-out proposal cycles. Start with a 1-week Readiness Checkup and walk away with a ranked, actionable roadmap by Friday.
-          </p>
-        </div>
-
-        <div class="bg-slatebrand-800/70 border border-slate-700/80 p-7 rounded-xl">
-          <h3 class="font-display font-bold text-lg text-coral-400 mb-2">100% Client-Owned Stack</h3>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            You own your Snowflake, Fivetran, dbt, and BI accounts directly—zero proprietary black boxes, vendor lock-in, or pass-through software markups.
-          </p>
-        </div>
-
-        <div class="bg-slatebrand-800/70 border border-slate-700/80 p-7 rounded-xl">
-          <h3 class="font-display font-bold text-lg text-coral-400 mb-2">Weekly Live Demos</h3>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            Every build sprint runs on a mandatory weekly Thursday walkthrough of working data models, live dashboards, and tested AI prompts.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT THE FOUNDER -->
-  <section id="about" class="py-20 lg:py-24 bg-white border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 sm:p-12">
-        <p class="text-coral-600 font-display font-bold text-sm uppercase tracking-wider mb-2">About the Founder</p>
-        <h2 class="font-display font-extrabold text-3xl text-slatebrand-900 tracking-tight mb-6">
-          Enterprise data rigor, right-sized for SMBs.
-        </h2>
-
-        <div class="space-y-4 text-slate-700 leading-relaxed text-base">
-          <p>
-            Hi, I’m <strong class="text-slatebrand-900">Michael Ferrett</strong>—founder of <strong class="text-slatebrand-900">Snack Size Data</strong>.
-          </p>
-          <p>
-            Over the past 13+ years, I’ve built and scaled enterprise business intelligence, data governance councils, and production AI data agents for multi-unit service and retail leaders—including <strong class="text-slatebrand-900">1-800-GOT-JUNK? / O2E Brands</strong> and <strong class="text-slatebrand-900">AutoCanada</strong>—supporting over 1,000 daily operational users.
-          </p>
-          <p>
-            I hold a <strong class="text-slatebrand-900">Master of Management Analytics (MMA)</strong> from Queen’s University and am a <strong class="text-slatebrand-900">Certified Scrum Product Owner</strong>, bridging hands-on modern architecture (<em>Snowflake, dbt, Fivetran, Tableau, and MCP AI Agents</em>) with practical, bottom-line business strategy.
-          </p>
-          <p>
-            I started Snack Size Data to give $5M–$50M companies the exact same governed data and AI advantage—delivered in fast, digestible bites.
-          </p>
-        </div>
-
-        <div class="mt-8 pt-6 border-t border-slate-200 flex flex-wrap gap-3">
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">Queen’s MMA</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">Snowflake &amp; dbt</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">Governed AI Agents</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">Certified Scrum Product Owner</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <!-- FOOTER CTA -->
-  <footer id="book" class="bg-slatebrand-950 text-white py-20">
+  <footer id="book" class="bg-slatebrand-950 text-white py-14 sm:py-20">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight mb-4">
-        Ready to take the guesswork out of your numbers?
+      <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight mb-4">
+        Ready for a snack break? Let’s talk!
       </h2>
-      <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-8">
-        No hard sell, no bloated retainers. Let’s spend 20 minutes talking through where your data lives today and which bite makes the most sense to start with.
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+        No hard sell, no bloated retainers. Let’s spend 30 minutes talking through where your data lives today, how
+        you’re using it with AI, and how you can get started with your first bite.
       </p>
 
-      <!-- Replace href below with your Cal.com or Calendly link -->
-      <a href="mailto:michael@snacksizedata.com?subject=20-Min%20Snack%20Size%20Data%20Intro%20Call" class="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-base transition-all shadow-lg shadow-coral-500/20 mb-12">
-        Book a 20-Minute Intro Call
-      </a>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-10 sm:mb-12">
+        <a href="https://calendar.proton.me/u/3/bookings#fEKfkzCD9PADO4DeawrhUJyiIUcLw2vNGWkW3rH8fKA=" target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-base transition-all shadow-lg shadow-coral-500/20">
+          Book a 30 Minute Call
+        </a>
+        <a href="https://www.snacksizedata.com" target="_blank" rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-lg bg-slatebrand-800 hover:bg-slate-700 border border-slate-700 text-white font-display font-semibold text-base transition-colors">
+          Explore Full Services &rarr;
+        </a>
+      </div>
 
-      <div class="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+      <div
+        class="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left text-xs text-slate-400 gap-3 sm:gap-4">
         <div class="font-display font-bold text-slate-300">
           SNACK <span class="text-coral-500">SIZE</span> DATA &bull; Better Data &gt; Smarter AI &gt; Small Bites
         </div>
         <div>
           Vancouver, BC &bull; Serving SMBs across North America &bull;
-          <a href="https://www.linkedin.com/in/michael-ferrett/" target="_blank" rel="noopener" class="text-slate-300 hover:text-coral-400 underline ml-1">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/michael-ferrett/" target="_blank" rel="noopener noreferrer"
+            class="text-slate-300 hover:text-coral-400 underline ml-1">LinkedIn</a>
+          &bull;
+          <a href="https://github.com/snacksizedata/snacksizedata.github.io" target="_blank" rel="noopener noreferrer"
+            class="text-slate-300 hover:text-coral-400 underline ml-1">GitHub</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Currency Toggle Script -->
+  <!-- Mobile Navigation Script -->
   <script>
-    function setCurrency(currency) {
-      const prices = document.querySelectorAll('.price-tag');
-      const labels = document.querySelectorAll('.currency-label');
-      const btnCad = document.getElementById('btn-cad');
-      const btnUsd = document.getElementById('btn-usd');
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      const isHidden = menu.classList.contains('hidden');
 
-      prices.forEach(el => {
-        el.textContent = currency === 'CAD' ? el.dataset.cad : el.dataset.usd;
-      });
+      menu.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden', isHidden);
+      closeIcon.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+    }
 
-      labels.forEach(el => {
-        if (el.textContent.includes('/mo')) {
-          el.textContent = `${currency}/mo`;
-        } else {
-          el.textContent = currency;
-        }
-      });
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
 
-      if (currency === 'CAD') {
-        btnCad.className = 'px-3.5 py-1.5 rounded-md text-xs font-display font-bold bg-slatebrand-900 text-white transition-colors';
-        btnUsd.className = 'px-3.5 py-1.5 rounded-md text-xs font-display font-bold text-slate-600 hover:text-slatebrand-900 transition-colors';
-      } else {
-        btnUsd.className = 'px-3.5 py-1.5 rounded-md text-xs font-display font-bold bg-slatebrand-900 text-white transition-colors';
-        btnCad.className = 'px-3.5 py-1.5 rounded-md text-xs font-display font-bold text-slate-600 hover:text-slatebrand-900 transition-colors';
-      }
+      menu.classList.add('hidden');
+      openIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
     }
   </script>
+
+  <!-- DIRECTORY SCRIPT -->
+  <script>
+    (() => {
+      const REPO = {
+        owner: 'snacksizedata',
+        name: 'snacksizedata.github.io',
+        branch: 'main',
+      };
+
+      const CACHE_KEY = `ssd_folders_v2_${REPO.owner}_${REPO.name}_${REPO.branch}`;
+      const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
+      const INITIAL_FILES_SHOWN = 6;
+
+      // Static fallback snapshot if GitHub API is offline or rate-limited
+      const STATIC_FALLBACK_TREE = [
+        { path: 'snowflake-agent-builder/SKILL.md', type: 'blob', size: 51659 },
+        { path: 'snowflake-agent-builder/REFERENCE.md', type: 'blob', size: 4879 },
+        { path: 'snowflake-agent-builder/customer_opportunity_basic_eval_config.yaml', type: 'blob', size: 765 },
+        { path: 'snowflake-agent-builder/customer_opportunity_advanced_eval_config.yaml', type: 'blob', size: 780 },
+        { path: 'snowflake-agent-builder/customer_opportunity_expert_eval_config.yaml', type: 'blob', size: 813 },
+        { path: 'snowflake-agent-builder/customer_opportunity_focused_eval_config.yaml', type: 'blob', size: 842 },
+      ];
+
+      // Fallback metadata & file summaries (automatically enriched live from files when loaded)
+      const FALLBACK_FOLDER_META = {
+        'snowflake-agent-builder': {
+          title: 'Snowflake Agent Builder',
+          badge: 'AI Skill & Evals',
+          purpose: 'Copilot for building, testing, and maintaining Snowflake Cortex AI agents—covering setup validation, evaluation question management, dataset publishing, evaluation runs, and dev-to-prod promotion.',
+          highlights: [
+            'Validate existing agent, eval table, dataset, and stage YAML setup',
+            'Create, modify, and diagnose evaluation questions with derived rubrics',
+            'Republish evaluation datasets and execute Cortex AI evaluation runs',
+            'Promote tested agents cleanly from dev to prod environments',
+          ],
+          fileSummaries: {
+            'SKILL.md': 'Primary copilot skill guide: workflows, naming conventions, MCP SQL blocks, and guardrails',
+            'REFERENCE.md': 'Derived-column SQL reference for EXPECTED_ANSWER, GROUND_TRUTH_OUTPUT, and bulk regeneration',
+            'customer_opportunity_basic_eval_config.yaml': 'Cortex Agent Evaluation Configuration — Customer Opportunity Basic',
+            'customer_opportunity_advanced_eval_config.yaml': 'Cortex Agent Evaluation Configuration — Customer Opportunity Advanced',
+            'customer_opportunity_expert_eval_config.yaml': 'Cortex Agent Evaluation Configuration — Customer Opportunity Expert',
+            'customer_opportunity_focused_eval_config.yaml': 'Cortex Agent Evaluation Configuration — Customer Opportunity Focused',
+          },
+        },
+      };
+
+      const state = {
+        folders: [],
+        expandedFolders: new Set(),
+        globalQuery: '',
+        dataSource: 'loading',
+      };
+
+      const els = {
+        folderGrid: document.getElementById('folder-grid'),
+        folderFilterNote: document.getElementById('folder-filter-note'),
+        statFolders: document.getElementById('stat-folders'),
+        statFiles: document.getElementById('stat-files'),
+        dataSourcePill: document.getElementById('data-source-pill'),
+        globalSearch: document.getElementById('global-search'),
+        btnRefreshTree: document.getElementById('btn-refresh-tree'),
+        refreshIcon: document.getElementById('refresh-icon'),
+      };
+
+      // ---------- Utility Helpers ----------
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function humanizeSlug(slug) {
+        return slug
+          .replace(/[-_]+/g, ' ')
+          .replace(/\b\w/g, (c) => c.toUpperCase());
+      }
+
+      function formatBytes(bytes) {
+        if (!Number.isFinite(bytes) || bytes < 0) return '—';
+        if (bytes < 1024) return `${bytes} B`;
+        const kb = bytes / 1024;
+        if (kb < 1024) return `${kb.toFixed(kb >= 10 ? 0 : 1)} KB`;
+        return `${(kb / 1024).toFixed(2)} MB`;
+      }
+
+      function getFileExtension(path) {
+        const name = path.split('/').pop() || '';
+        const idx = name.lastIndexOf('.');
+        return idx > 0 ? name.slice(idx + 1).toLowerCase() : '';
+      }
+
+      function getFileTypeMeta(path) {
+        const ext = getFileExtension(path);
+        const map = {
+          md: { label: 'MD', group: 'Markdown', badgeClass: 'bg-coral-500/15 text-coral-600 border-coral-500/25' },
+          markdown: { label: 'MD', group: 'Markdown', badgeClass: 'bg-coral-500/15 text-coral-600 border-coral-500/25' },
+          yaml: { label: 'YAML', group: 'YAML', badgeClass: 'bg-sky-500/10 text-sky-700 border-sky-500/25' },
+          yml: { label: 'YAML', group: 'YAML', badgeClass: 'bg-sky-500/10 text-sky-700 border-sky-500/25' },
+          sql: { label: 'SQL', group: 'SQL', badgeClass: 'bg-indigo-500/10 text-indigo-700 border-indigo-500/25' },
+          json: { label: 'JSON', group: 'JSON', badgeClass: 'bg-amber-500/10 text-amber-700 border-amber-500/25' },
+          py: { label: 'PY', group: 'Python', badgeClass: 'bg-emerald-500/10 text-emerald-700 border-emerald-500/25' },
+          js: { label: 'JS', group: 'JavaScript', badgeClass: 'bg-amber-500/10 text-amber-700 border-amber-500/25' },
+          ts: { label: 'TS', group: 'TypeScript', badgeClass: 'bg-blue-500/10 text-blue-700 border-blue-500/25' },
+          sh: { label: 'SH', group: 'Shell', badgeClass: 'bg-slate-200 text-slate-700 border-slate-300' },
+          csv: { label: 'CSV', group: 'CSV', badgeClass: 'bg-emerald-500/10 text-emerald-700 border-emerald-500/25' },
+        };
+        return map[ext] || {
+          label: (ext || 'FILE').toUpperCase().slice(0, 5),
+          group: (ext || 'Other').toUpperCase(),
+          badgeClass: 'bg-slate-100 text-slate-700 border-slate-200',
+        };
+      }
+
+      function fileSortPriority(file) {
+        const lower = file.relPath.toLowerCase();
+        if (lower === 'skill.md') return 0;
+        if (lower === 'readme.md') return 1;
+        if (lower === 'reference.md') return 2;
+        if (lower.endsWith('.md')) return 3;
+        return 4;
+      }
+
+      function githubBlobUrl(path) {
+        const encoded = path.split('/').map(encodeURIComponent).join('/');
+        return `https://github.com/${REPO.owner}/${REPO.name}/blob/${REPO.branch}/${encoded}`;
+      }
+
+      function githubTreeUrl(folder) {
+        return `https://github.com/${REPO.owner}/${REPO.name}/tree/${REPO.branch}/${encodeURIComponent(folder)}`;
+      }
+
+      function rawGithubUrl(path) {
+        const encoded = path.split('/').map(encodeURIComponent).join('/');
+        return `https://raw.githubusercontent.com/${REPO.owner}/${REPO.name}/${REPO.branch}/${encoded}`;
+      }
+
+      function relativeSiteUrl(path) {
+        return './' + path.split('/').map(encodeURIComponent).join('/');
+      }
+
+      function stripMarkdownInline(text) {
+        return text
+          .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+          .replace(/[`*_~]/g, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      function parseFrontmatter(markdown) {
+        const match = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+        if (!match) return { meta: null, body: markdown };
+
+        const rawYaml = match[1];
+        const body = markdown.slice(match[0].length);
+        const meta = {};
+        const lines = rawYaml.split(/\r?\n/);
+        let currentKey = null;
+        let blockMode = null;
+
+        for (const line of lines) {
+          if (currentKey && (/^\s+/.test(line) || line.trim() === '')) {
+            const cleaned = line.trim();
+            if (cleaned) {
+              meta[currentKey] = meta[currentKey]
+                ? (blockMode === '|' ? `${meta[currentKey]}\n${cleaned}` : `${meta[currentKey]} ${cleaned}`)
+                : cleaned;
+            }
+            continue;
+          }
+          const kv = line.match(/^([A-Za-z0-9_-]+)\s*:\s*(.*)$/);
+          if (kv) {
+            currentKey = kv[1];
+            const val = kv[2].trim();
+            if (val === '>' || val === '>-' || val === '|' || val === '|-') {
+              blockMode = val[0];
+              meta[currentKey] = '';
+            } else {
+              blockMode = null;
+              meta[currentKey] = val.replace(/^['"]|['"]$/g, '');
+            }
+          }
+        }
+
+        return { meta: Object.keys(meta).length ? meta : null, body };
+      }
+
+      function extractFileOneLiner(content, file) {
+        const ext = getFileExtension(file.path);
+        if (ext === 'md' || ext === 'markdown') {
+          const { meta, body } = parseFrontmatter(content);
+          if (meta && meta.description) {
+            return stripMarkdownInline(meta.description).slice(0, 140);
+          }
+          const h1 = body.match(/^#\s+(.+)$/m);
+          // Find first descriptive paragraph after H1
+          const lines = body.split(/\r?\n/);
+          let firstPara = '';
+          for (const line of lines) {
+            const t = line.trim();
+            if (!t || t.startsWith('#') || t.startsWith('|') || t.startsWith('```') || t.startsWith('---')) continue;
+            firstPara = stripMarkdownInline(t);
+            break;
+          }
+          if (h1 && firstPara) {
+            const title = stripMarkdownInline(h1[1]);
+            return firstPara.length <= 130 ? `${title} — ${firstPara}` : title;
+          }
+          return (h1 && stripMarkdownInline(h1[1])) || firstPara || '';
+        }
+
+        // YAML, SQL, Python, Shell, JS comment header on first non-empty line
+        const lines = content.split(/\r?\n/).slice(0, 6);
+        for (const rawLine of lines) {
+          const line = rawLine.trim();
+          if (!line) continue;
+          const commentMatch = line.match(/^(?:#|--|\/\/)\s*(.+)$/);
+          if (commentMatch) {
+            const cleaned = commentMatch[1].trim();
+            if (cleaned && !/^(updated|created|date|author)\s*:/i.test(cleaned)) {
+              return cleaned.slice(0, 140);
+            }
+          } else {
+            break;
+          }
+        }
+        return '';
+      }
+
+      function extractHighlightsFromDoc(body) {
+        // Look for an initial numbered or bulleted list before the first ## section
+        const intro = body.split(/^##\s+/m)[0] || '';
+        const items = [];
+        for (const line of intro.split(/\r?\n/)) {
+          const m = line.match(/^\s*(?:\d+\.|[-*])\s+(.+)$/);
+          if (m) {
+            const cleaned = stripMarkdownInline(m[1]);
+            if (cleaned) items.push(cleaned);
+          }
+        }
+        if (items.length >= 2) return items.slice(0, 5);
+
+        // Otherwise pull top-level ## section headings as highlights
+        const headings = [];
+        for (const match of body.matchAll(/^##\s+(.+)$/gm)) {
+          const h = stripMarkdownInline(match[1]);
+          if (h && !/^(quick reference|table of contents)$/i.test(h)) {
+            headings.push(h);
+          }
+          if (headings.length >= 4) break;
+        }
+        return headings;
+      }
+
+      // ---------- Data Fetching ----------
+
+      async function fetchRepoTree(forceRefresh = false) {
+        if (!forceRefresh) {
+          try {
+            const cachedRaw = sessionStorage.getItem(CACHE_KEY);
+            if (cachedRaw) {
+              const cached = JSON.parse(cachedRaw);
+              if (cached && Array.isArray(cached.tree) && Date.now() - cached.ts < CACHE_TTL_MS) {
+                state.dataSource = 'cache';
+                return cached.tree;
+              }
+            }
+          } catch (_) { /* ignore storage errors */ }
+        }
+
+        const url = `https://api.github.com/repos/${REPO.owner}/${REPO.name}/git/trees/${REPO.branch}?recursive=1`;
+        try {
+          const res = await fetch(url, {
+            headers: { Accept: 'application/vnd.github+json' },
+            cache: forceRefresh ? 'no-store' : 'default',
+          });
+          if (!res.ok) throw new Error(`GitHub API HTTP ${res.status}`);
+          const data = await res.json();
+          if (!Array.isArray(data.tree)) throw new Error('Unexpected tree payload');
+
+          state.dataSource = 'github';
+          try {
+            sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), tree: data.tree }));
+          } catch (_) { /* ignore quota */ }
+          return data.tree;
+        } catch (err) {
+          console.warn('GitHub tree lookup unavailable, using static fallback:', err);
+          state.dataSource = 'fallback';
+          return STATIC_FALLBACK_TREE;
+        }
+      }
+
+      async function fetchFileText(path) {
+        const candidates = [];
+        if (window.location.protocol !== 'file:') {
+          candidates.push(relativeSiteUrl(path));
+        }
+        candidates.push(rawGithubUrl(path));
+
+        for (const url of candidates) {
+          try {
+            const res = await fetch(url);
+            if (!res.ok) continue;
+            return await res.text();
+          } catch (_) { /* try next candidate */ }
+        }
+        return null;
+      }
+
+      function buildFolderStructure(treeItems) {
+        const grouped = new Map();
+
+        for (const item of treeItems) {
+          if (item.type !== 'blob' || !item.path || !item.path.includes('/')) continue;
+
+          const segments = item.path.split('/');
+          if (segments.some((seg) => seg.startsWith('.'))) continue;
+
+          const rootFolder = segments[0];
+          const relPath = segments.slice(1).join('/');
+          const fileName = segments[segments.length - 1];
+
+          if (!grouped.has(rootFolder)) {
+            const hint = FALLBACK_FOLDER_META[rootFolder] || {};
+            grouped.set(rootFolder, {
+              name: rootFolder,
+              title: hint.title || humanizeSlug(rootFolder),
+              purpose: hint.purpose || '',
+              highlights: Array.isArray(hint.highlights) ? [...hint.highlights] : [],
+              badge: hint.badge || 'Folder',
+              files: [],
+              totalSize: 0,
+            });
+          }
+
+          const folderObj = grouped.get(rootFolder);
+          const hintSummary = FALLBACK_FOLDER_META[rootFolder]?.fileSummaries?.[relPath] || '';
+          const fileEntry = {
+            path: item.path,
+            relPath,
+            name: fileName,
+            size: item.size || 0,
+            meta: getFileTypeMeta(item.path),
+            summary: hintSummary,
+          };
+          folderObj.files.push(fileEntry);
+          folderObj.totalSize += fileEntry.size;
+        }
+
+        const folders = Array.from(grouped.values()).sort((a, b) => a.name.localeCompare(b.name));
+        for (const folder of folders) {
+          folder.files.sort((a, b) => {
+            const pa = fileSortPriority(a);
+            const pb = fileSortPriority(b);
+            if (pa !== pb) return pa - pb;
+            return a.relPath.localeCompare(b.relPath);
+          });
+
+          if (folder.badge === 'Folder') {
+            const hasSkill = folder.files.some((f) => f.relPath.toLowerCase() === 'skill.md');
+            const hasYaml = folder.files.some((f) => f.meta.label === 'YAML');
+            if (hasSkill && hasYaml) folder.badge = 'AI Skill & Configs';
+            else if (hasSkill) folder.badge = 'AI Skill';
+            else if (folder.files.some((f) => f.meta.label === 'MD')) folder.badge = 'Playbook & Docs';
+          }
+        }
+
+        state.folders = folders;
+      }
+
+      // Dynamically enrich folder purposes, highlights, and file summaries from actual repo files
+      async function enrichFoldersFromContents() {
+        const textExtensions = new Set(['md', 'markdown', 'yaml', 'yml', 'sql', 'py', 'sh', 'js', 'ts', 'txt']);
+
+        await Promise.all(
+          state.folders.map(async (folder) => {
+            const primaryDoc = folder.files.find((f) => /^(skill|readme)\.md$/i.test(f.relPath));
+
+            // Fetch primary doc for folder purpose & highlights
+            if (primaryDoc) {
+              const text = await fetchFileText(primaryDoc.path);
+              if (text) {
+                const { meta, body } = parseFrontmatter(text);
+                if (meta && meta.description) {
+                  folder.purpose = stripMarkdownInline(meta.description);
+                } else if (!folder.purpose) {
+                  const lines = body.split(/\r?\n/);
+                  for (const line of lines) {
+                    const t = line.trim();
+                    if (!t || t.startsWith('#') || t.startsWith('|') || t.startsWith('```')) continue;
+                    folder.purpose = stripMarkdownInline(t).slice(0, 260);
+                    break;
+                  }
+                }
+
+                const h1 = body.match(/^#\s+(.+)$/m);
+                if (h1 && !FALLBACK_FOLDER_META[folder.name]?.title) {
+                  folder.title = stripMarkdownInline(h1[1]);
+                }
+
+                const extractedHighlights = extractHighlightsFromDoc(body);
+                if (extractedHighlights.length) {
+                  folder.highlights = extractedHighlights;
+                }
+
+                if (!primaryDoc.summary) {
+                  primaryDoc.summary = extractFileOneLiner(text, primaryDoc);
+                }
+              }
+            }
+
+            // Peek at other text files (up to 12 per folder) to extract 1-line summaries
+            const otherFiles = folder.files
+              .filter((f) => f !== primaryDoc && !f.summary && textExtensions.has(getFileExtension(f.path)))
+              .slice(0, 12);
+
+            await Promise.all(
+              otherFiles.map(async (file) => {
+                const text = await fetchFileText(file.path);
+                if (text) {
+                  file.summary = extractFileOneLiner(text, file);
+                }
+              })
+            );
+          })
+        );
+
+        renderFolderCards();
+      }
+
+      // ---------- UI Rendering ----------
+
+      function updateStatusIndicators() {
+        const totalFiles = state.folders.reduce((acc, f) => acc + f.files.length, 0);
+        els.statFolders.textContent = `${state.folders.length} ${state.folders.length === 1 ? 'Folder' : 'Folders'}`;
+        els.statFiles.textContent = `${totalFiles} ${totalFiles === 1 ? 'File' : 'Files'}`;
+
+        if (state.dataSource === 'github' || state.dataSource === 'cache') {
+          els.dataSourcePill.innerHTML = `
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Live from GitHub</span>
+          `;
+        } else {
+          els.dataSourcePill.innerHTML = `
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Static fallback index</span>
+          `;
+        }
+      }
+
+      function renderFolderCards() {
+        const q = state.globalQuery.trim().toLowerCase();
+        const filtered = state.folders.filter((folder) => {
+          if (!q) return true;
+          if (
+            folder.name.toLowerCase().includes(q) ||
+            folder.title.toLowerCase().includes(q) ||
+            folder.purpose.toLowerCase().includes(q) ||
+            folder.highlights.some((h) => h.toLowerCase().includes(q))
+          ) {
+            return true;
+          }
+          return folder.files.some(
+            (f) => f.relPath.toLowerCase().includes(q) || f.summary.toLowerCase().includes(q)
+          );
+        });
+
+        if (q) {
+          els.folderFilterNote.textContent = `Showing ${filtered.length} of ${state.folders.length} folder(s) matching "${state.globalQuery.trim()}".`;
+        } else {
+          els.folderFilterNote.textContent = `${state.folders.length} top-level ${state.folders.length === 1 ? 'folder' : 'folders'} underneath the repository root.`;
+        }
+
+        if (!filtered.length) {
+          els.folderGrid.className = 'grid gap-8';
+          els.folderGrid.innerHTML = `
+            <div class="rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
+              <p class="font-display font-bold text-lg text-slatebrand-900 mb-1">No matching folders found</p>
+              <p class="text-sm text-slate-500">Try a different search term or click Sync to refresh from GitHub.</p>
+            </div>
+          `;
+          return;
+        }
+
+        // Adapt grid cleanly: single featured card when 1 folder, 2-col for 2+ folders
+        const isSingle = filtered.length === 1;
+        els.folderGrid.className = isSingle
+          ? 'grid grid-cols-1 gap-8'
+          : 'grid grid-cols-1 lg:grid-cols-2 gap-8';
+
+        els.folderGrid.innerHTML = filtered.map((folder) => {
+          const typeCounts = new Map();
+          for (const f of folder.files) {
+            typeCounts.set(f.meta.group, (typeCounts.get(f.meta.group) || 0) + 1);
+          }
+
+          const typePills = Array.from(typeCounts.entries())
+            .map(([group, count]) => `
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200 font-mono text-xs font-semibold text-slate-700">
+                ${count} ${escapeHtml(group)}
+              </span>
+            `)
+            .join('');
+
+          const isExpanded = state.expandedFolders.has(folder.name);
+          const visibleFiles = isExpanded ? folder.files : folder.files.slice(0, INITIAL_FILES_SHOWN);
+          const hiddenCount = folder.files.length - visibleFiles.length;
+
+          const primaryDoc = folder.files.find((f) => /^(skill|readme)\.md$/i.test(f.relPath));
+
+          const highlightsHtml = folder.highlights.length
+            ? `
+              <div class="mt-5">
+                <p class="text-[11px] font-display font-bold uppercase tracking-wider text-slate-400 mb-2.5">Key Capabilities</p>
+                <ul class="space-y-2 text-sm text-slate-700">
+                  ${folder.highlights.map((item) => `
+                    <li class="flex items-start gap-2.5">
+                      <span class="text-coral-500 font-bold leading-snug">&check;</span>
+                      <span class="leading-snug">${escapeHtml(item)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+            `
+            : '';
+
+          const filesHtml = visibleFiles.map((file) => `
+            <li class="py-3 first:pt-0 last:pb-0 flex items-start justify-between gap-3">
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="px-1.5 py-0.5 rounded border text-[10px] font-mono font-bold ${file.meta.badgeClass}">
+                    ${escapeHtml(file.meta.label)}
+                  </span>
+                  <a
+                    href="${githubBlobUrl(file.path)}"
+                    target="_blank"
+                    rel="noopener"
+                    class="font-mono text-xs font-semibold text-slatebrand-900 hover:text-coral-600 transition-colors break-all"
+                  >
+                    ${escapeHtml(file.relPath)}
+                  </a>
+                </div>
+                ${file.summary ? `<p class="text-xs text-slate-500 mt-1 leading-relaxed">${escapeHtml(file.summary)}</p>` : ''}
+              </div>
+              <span class="shrink-0 font-mono text-[11px] text-slate-400 pt-0.5">${formatBytes(file.size)}</span>
+            </li>
+          `).join('');
+
+          const toggleMoreHtml = folder.files.length > INITIAL_FILES_SHOWN
+            ? `
+              <button
+                type="button"
+                data-toggle-folder="${escapeHtml(folder.name)}"
+                class="mt-4 text-xs font-display font-bold text-coral-600 hover:text-coral-500 transition-colors"
+              >
+                ${isExpanded ? 'Show fewer files ↑' : `Show ${hiddenCount} more file${hiddenCount === 1 ? '' : 's'} ↓`}
+              </button>
+            `
+            : '';
+
+          return `
+            <article class="rounded-2xl border border-slate-200 bg-white shadow-sm hover:border-slate-300 transition-all overflow-hidden flex flex-col">
+              <!-- Card Top Header -->
+              <div class="px-7 py-6 bg-slatebrand-900 text-white border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-start gap-3.5 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-coral-500/15 border border-coral-500/30 text-coral-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-2.5 flex-wrap">
+                      <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white tracking-tight">${escapeHtml(folder.title)}</h3>
+                      <span class="px-2.5 py-0.5 rounded-full bg-slatebrand-800 border border-slate-700 text-coral-400 font-display font-bold text-[11px] uppercase tracking-wider">
+                        ${escapeHtml(folder.badge)}
+                      </span>
+                    </div>
+                    <p class="font-mono text-xs text-slate-300 mt-1">${escapeHtml(folder.name)}/</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2 text-xs font-mono text-slate-300 shrink-0">
+                  <span class="px-2.5 py-1 rounded-md bg-slatebrand-800 border border-slate-700">${folder.files.length} files</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slatebrand-800 border border-slate-700">${formatBytes(folder.totalSize)}</span>
+                </div>
+              </div>
+
+              <!-- Card Body: Purpose + Contents Summary -->
+              <div class="p-7 flex-1 grid ${isSingle ? 'lg:grid-cols-12 gap-8' : 'grid-cols-1 gap-7'}">
+                <!-- Purpose Column -->
+                <div class="${isSingle ? 'lg:col-span-5' : ''}">
+                  <p class="text-coral-600 font-display font-bold text-xs uppercase tracking-wider mb-2">Purpose</p>
+                  <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                    ${escapeHtml(folder.purpose || 'Open toolkit and supporting artifacts stored under this folder.')}
+                  </p>
+                  ${highlightsHtml}
+                </div>
+
+                <!-- Contents Summary Column -->
+                <div class="${isSingle ? 'lg:col-span-7 lg:border-l lg:border-slate-100 lg:pl-8' : 'pt-6 border-t border-slate-100'}">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <p class="text-coral-600 font-display font-bold text-xs uppercase tracking-wider">Contents Summary</p>
+                    <div class="flex flex-wrap gap-1.5">${typePills}</div>
+                  </div>
+
+                  <ul class="divide-y divide-slate-100">
+                    ${filesHtml}
+                  </ul>
+                  ${toggleMoreHtml}
+                </div>
+              </div>
+
+              <!-- Card Footer Actions -->
+              <div class="px-7 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs font-mono text-slate-500">
+                  ${REPO.owner}/${REPO.name}/${escapeHtml(folder.name)}
+                </span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  ${primaryDoc ? `
+                    <a
+                      href="${githubBlobUrl(primaryDoc.path)}"
+                      target="_blank"
+                      rel="noopener"
+                      class="px-4 py-2 rounded-lg border border-slatebrand-900 text-slatebrand-900 hover:bg-slatebrand-900 hover:text-white font-display font-bold text-xs transition-colors"
+                    >
+                      Read ${escapeHtml(primaryDoc.name)}
+                    </a>
+                  ` : ''}
+                  <a
+                    href="${githubTreeUrl(folder.name)}"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-coral-500 hover:bg-coral-600 text-white font-display font-bold text-xs transition-colors"
+                  >
+                    <span>Open Folder on GitHub</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Bind expand/collapse buttons for folders with many files
+        els.folderGrid.querySelectorAll('[data-toggle-folder]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const name = btn.getAttribute('data-toggle-folder');
+            if (state.expandedFolders.has(name)) state.expandedFolders.delete(name);
+            else state.expandedFolders.add(name);
+            renderFolderCards();
+          });
+        });
+      }
+
+      // ---------- Event Listeners ----------
+
+      els.globalSearch.addEventListener('input', (e) => {
+        state.globalQuery = e.target.value;
+        renderFolderCards();
+      });
+
+      els.btnRefreshTree.addEventListener('click', async () => {
+        els.refreshIcon.classList.add('animate-spin');
+        await init(true);
+        setTimeout(() => els.refreshIcon.classList.remove('animate-spin'), 400);
+      });
+
+      // ---------- Bootstrap ----------
+
+      async function init(forceRefresh = false) {
+        const tree = await fetchRepoTree(forceRefresh);
+        buildFolderStructure(tree);
+        updateStatusIndicators();
+        renderFolderCards();
+        enrichFoldersFromContents();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => init(false));
+      } else {
+        init(false);
+      }
+    })();
+  </script>
 </body>
+
 </html>
