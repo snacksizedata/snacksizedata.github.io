@@ -24,7 +24,7 @@ You are a copilot supporting human efforts to build, test, and maintain AI agent
 
 | Item | Value |
 |------|--------|
-| **Dev defaults** | `{DATABASE}` = `DEV_DATA`, `{SCHEMA}` = `EVALUATIONS`, `{STAGE}` = `EVAL_CONFIG_STAGE` |
+| **Dev defaults** | `{DATABASE}` = `DEV_DATA`, `{SCHEMA}` = `EVALUATIONS`, `{STAGE}` = `EVAL_CONFIG_FILES` |
 | **MCP tool** | `sql-execution` on `user-semantic-builder` — one statement per call |
 
 **Agent shortcuts** (resolve artifacts without `SHOW AGENTS` when user names the agent):
@@ -37,7 +37,7 @@ You are a copilot supporting human efforts to build, test, and maintain AI agent
 
 Prefix eval/dataset names with `EVAL_` / `DATASET_EVAL_` and `{DATABASE}.{SCHEMA}.` as in [Naming conventions](#naming-conventions).
 
-**Question `#N` → `EVALUATION_ID`** — Variant Basic: `VARIANT_BASIC_EVAL_` + zero-padded N (e.g. `#22` → `VARIANT_BASIC_EVAL_022`). If prefix unknown, fetch one row: `WHERE EVALUATION_ID = …` or subquery on `question_num = N`.
+**Question `#N` → `EVALUATION_ID`** — Variant Basic: `VARIANT_BASIC_EVAL_` + zero-padded N (e.g. `#14` → `VARIANT_BASIC_EVAL_014`). If prefix unknown, fetch one row: `WHERE EVALUATION_ID = …` or subquery on `question_num = N`.
 
 **Workflow routing**
 
@@ -821,10 +821,10 @@ Setting the schema context is critical — `GET_DDL` output does not include ful
 ```sql
 CREATE OR REPLACE SECURE VIEW PROD_DATA.{SCHEMA}.{VIEW_NAME}
 AS
-SELECT * FROM PROD_ANALYZE.{SOURCE_SCHEMA}.{SOURCE_VIEW};
+SELECT * FROM PROD_DATA.{SOURCE_SCHEMA}.{SOURCE_VIEW};
 ```
 
-The DEV view typically already references the PROD_ANALYZE source (check with `GET_DDL('VIEW', 'DEV_DATA.{SCHEMA}.{VIEW_NAME}')`). Copy the same source reference.
+The DEV view typically already references the PROD_DATA source (check with `GET_DDL('VIEW', 'DEV_DATA.{SCHEMA}.{VIEW_NAME}')`). Copy the same source reference.
 
 ### Step 3 — Create the semantic view
 
